@@ -58,14 +58,13 @@ The dashboard includes visualizations for:
 - Data visualization
 
 ## How to Use
-1. Download `Bike Sales Project.xlsx` from this repository.
-2. Open the workbook using Microsoft Excel.
-3. Explore the raw data and cleaned data sheets.
-4. Review the Pivot Table sheet.
-5. Open the Dashboard sheet to view the visual analysis.
+1. Open the `Excel` folder in this repository.
+2. Download `Bike Sales Project.xlsx`.
+3. Open it using Microsoft Excel.
+4. Explore the four worksheets.
 
 ## Project Files
-- `Bike Sales Project.xlsx` – Excel workbook containing the dataset, cleaned data, Pivot Tables, and dashboard.
+- `Excel/Bike Sales Project.xlsx` – Excel workbook containing the dataset, cleaned data, Pivot Tables, and dashboard.
 
 ---
 
